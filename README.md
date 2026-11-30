@@ -50,8 +50,6 @@ fn main() {
 </main.rs>
 ```
 
----
-
 ## Key Features
 
 - **Interactive Virtual Workspace (`Storage/`):** Mix and match individual files and nested folders into a unified staging tree, inspect file sizes and recursive folder counts, and delete unwanted files or directories before exporting.

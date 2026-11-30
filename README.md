@@ -21,12 +21,14 @@ Sharing multi-file codebases with Large Language Models (ChatGPT, Claude, Gemini
 
 When copied, AppParsing produces a clean, deterministic prompt payload combining an ASCII directory tree with syntax-highlighted XML file blocks:
 
+```txt
 <folder_tree>
 └── my-project/
     ├── src/
     │   └── main.rs
     └── Cargo.toml
 </folder_tree>
+```
 
 <Cargo.toml>
 
